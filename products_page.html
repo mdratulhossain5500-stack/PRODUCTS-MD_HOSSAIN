@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | মোঃ হোসেন</title>
+    <!-- Google Font for stylish, modern typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset default browser spacing */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Main soft blue gradient background extracted from original code */
+        body {
+            background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Large outer container box extracted from original code */
+        .card {
+            background: #ffffff;
+            max-width: 1200px;
+            width: 100%;
+            min-height: 520px;
+            border-radius: 24px;
+            box-shadow: 0 20px 40px rgba(15, 23, 42, 0.12);
+            overflow: hidden;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.8);
+        }
+
+        /* Colored top section of the main container box */
+        .header-bg {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #2563eb 100%);
+            padding: 28px 20px 32px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+        }
+
+        /* Home button styled strictly using the container's existing blue and white palette */
+        .home-btn {
+            display: inline-block;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            padding: 8px 26px;
+            border-radius: 50px;
+            color: #ffffff;
+            background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+            border: 1.5px solid #ffffff;
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.25);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .home-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(15, 23, 42, 0.35);
+        }
+
+        /* Large, stylish Products heading inside the colored section */
+        .products-heading {
+            font-size: 36px;
+            font-weight: 700;
+            color: #ffffff;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            text-shadow: 0 4px 12px rgba(15, 23, 42, 0.3);
+        }
+
+        /* Horizontal grid container for the 4 product boxes */
+        #products-list {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 28px 24px;
+        }
+
+        /* Individual product card styling */
+        .product-item {
+            flex: 1 1 240px;
+            max-width: 270px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 18px;
+            padding: 16px;
+            box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .product-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 14px 28px rgba(30, 58, 138, 0.14);
+            border-color: #93c5fd;
+        }
+
+        /* Product box label badge */
+        .product-label {
+            display: inline-block;
+            background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: 700;
+            letter-spacing: 0.6px;
+            padding: 6px 18px;
+            border-radius: 50px;
+            margin-bottom: 14px;
+            box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+        }
+
+        /* Side-by-side container for the two product photos */
+        .product-images {
+            display: flex;
+            gap: 8px;
+            width: 100%;
+            margin-bottom: 14px;
+        }
+
+        .product-images img {
+            width: calc(50% - 4px);
+            height: 120px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 1px solid #cbd5e1;
+            background: #e2e8f0;
+            transition: transform 0.25s ease;
+        }
+
+        .product-images img:hover {
+            transform: scale(1.04);
+        }
+
+        /* Text description box loaded from .txt files */
+        .product-text {
+            width: 100%;
+            flex-grow: 1;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 12px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 13px;
+            font-weight: 600;
+            color: #1e293b;
+            line-height: 1.5;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+            text-align: left;
+            min-height: 80px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Main outer container -->
+    <div class="card">
+        <!-- Colored header section -->
+        <div class="header-bg">
+            <a href="https://mdratulhossain5500-stack.github.io/MD_Hossain-Badda/" class="home-btn">Home</a>
+            <h1 class="products-heading">Products</h1>
+        </div>
+
+        <div id="products-list">
+            <div class="product-item" data-product="1">
+                <h2 class="product-label">Product1</h2>
+                <div class="product-images">
+                    <img src="product1.a.jpg" alt="product1.a">
+                    <img src="product1.b.jpg" alt="product1.b">
+                </div>
+                <pre id="product1-text" class="product-text"></pre>
+            </div>
+            <div class="product-item" data-product="2">
+                <h2 class="product-label">Product2</h2>
+                <div class="product-images">
+                    <img src="product2.a.jpg" alt="product2.a">
+                    <img src="product2.b.jpg" alt="product2.b">
+                </div>
+                <pre id="product2-text" class="product-text"></pre>
+            </div>
+            <div class="product-item" data-product="3">
+                <h2 class="product-label">Product3</h2>
+                <div class="product-images">
+                    <img src="product3.a.jpg" alt="product3.a">
+                    <img src="product3.b.jpg" alt="product3.b">
+                </div>
+                <pre id="product3-text" class="product-text"></pre>
+            </div>
+            <div class="product-item" data-product="4">
+                <h2 class="product-label">Product4</h2>
+                <div class="product-images">
+                    <img src="product4.a.jpg" alt="product4.a">
+                    <img src="product4.b.jpg" alt="product4.b">
+                </div>
+                <pre id="product4-text" class="product-text"></pre>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        [1, 2, 3, 4].forEach((num) => {
+            fetch(`product${num}.txt`)
+                .then((res) => res.text())
+                .then((text) => {
+                    document.getElementById(`product${num}-text`).textContent = text;
+                })
+                .catch(() => {});
+        });
+    </script>
+
+</body>
+</html>
